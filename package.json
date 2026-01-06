@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@linear/sdk": "37.0.0",
-    "@modelcontextprotocol/sdk": "0.6.0",
+    "@modelcontextprotocol/sdk": "1.25.1",
     "dotenv": "16.4.7"
   },
   "devDependencies": {
